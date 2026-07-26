@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+
+:root{
+    --primary-color:#033b4a
+    --secondary-color:#20c997
+    --gray:#4a4a4d
+    --bg-primary:#ecf0f3
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Yrsa", serif;
+
+}
+h1,
+h2{
+    font-family: "Saira", sans-serif;
+}
+ul{
+   list-style: none; 
+}
+a{
+   text-decoration: none; 
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+}
+.text-primary{
+    color: #033b4a;
+}
+.btn-primary{
+    background-color: #033b4a;
+    color: #fff;
+    padding: 8px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover{
+    background-color: #15a076;
+}
+/*HEADWR STARE */
+#home{
+    background-color: #ecf0f3;
+    height: 100vh;
+
+
+}
+#home .navbar{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    position: fixed;
+    width: 100%;
+   
+
+}
+#home .navbar nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+     padding: 1.5rem 2rem;
+   
+
+
+}
+#home #logo{
+    color: #033b4a;
+    font-size: 25px;
+    font-weight: 600;
+
+}
+#home .navbar nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#home .navbar nav ul a{
+    margin: 0 15px;
+    color: #033b4a;
+    font-weight: 600;
+}
+#home .header-content{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 5rem 2rem 0;
+    height: 100%;
+   
+
+}
+#home .header-content .content-text{
+    margin-bottom: 5rem;
+}
+
+#home .header-content p span{
+    font-weight: 700;
+    font-size: 20px;
+
+}
+ #home .header-content h1{
+    font-size: 60px;
+    color: #033b4a;
+    text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+#home .header-content .title{
+    font-size: 20px;
+    color: #033b4a;
+    margin: 10px 0;
+    font-weight: 500;
+}
+#home .header-content .social{
+    margin: 1rem 0 2rem;
+
+}
+#home .header-content .social a i{
+    font-size: 18px;
+    padding: 10px;
+    background-color: #0a0b0c;
+    color: #fff;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+    
+}
+#home .header-content .social a i:hover{
+    transform: scale(0.85);
+}
+header .header-content img{
+    max-width: 450px;
+
+}
+#about
+.skills {
+   padding: 6rem 0;
+}
+#about h2
+.skills h2
+#services h2{
+    text-align: center;
+    font-size: 40px;
+    color: #033b4a;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+#about hr
+#skills hr
+#services hr{
+  width: 100px;
+  height: 3px;
+  border: none;
+  margin: 5px auto 0;
+  background-color: #15a076;
+}
+#about .about-content{
+    margin: 4rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 3rem;
+}
+#about .about-content .coi-1 h3{
+    font-size: 30px;
+    color: #174855;
+    margin-bottom: 20px;
+}
+#about .about-content .coi-1 p{
+    color: #033b4a;
+    margin-bottom: 20px;
+    line-height: 1.8;
+
+}
+#about .about-content .coi-2 p{
+    color: #033b4a;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #174855;
+
+}
+#skills{
+    padding: 6rem 0;
+}
+#skills h2{
+     text-align: center;
+    font-size: 40px;
+    color: #033b4a;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+}
+#skills hr{
+  width: 100px;
+  height: 3px;
+  border: none;
+  margin: 5px auto 0;
+  background-color: #15a076;
+}
+#skills{
+    background-color: #222324;
+
+}
+#skills h2{
+    color: #ccc;
+     font-family: "Saira", sans-serif;
+}
+#skills .skills-content{
+    margin-top: 2rem;
+    background-color: #ccc;
+}
+#skills .skills-content .row{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    text-align: center;
+}
+#skills .skills-content .row .item{
+    color: #fff;
+    background-color: #000;
+    margin: 20px;
+    padding: 1rem;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    transition: all 0.03s ease;
+
+}
+
+#skills .skills-content .row .item:hover{
+    box-shadow: 10px 10px 10px #222324;
+}
+
+
+#skills .row img{
+    max-width: 50px;
+}
+
+#services{
+    padding: 6rem 0;
+}
+#services h2{
+     text-align: center;
+    font-size: 40px;
+    color: #111111;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+#services hr{ 
+width: 100px;
+  height: 3px;
+  border: none;
+  margin: 5px auto 0;
+  background-color: #151616;
+}
+#services{
+    background: #f2f4f5;
+}
+#services .heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#services .heading img{
+   width: 55px; 
+   margin-right: 10px;
+}
+#services .item img{
+    max-width: 30%;
+}
+#services .item{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 4rem;
+    text-align: center;
+}
+#services .row .item{
+   background-color: #174855; 
+   padding: 30px 15px;
+}
+#portfolio{
+    padding: 6rem 0;
+}
+#portfolio h2{
+     text-align: center;
+    font-size: 40px;
+    color: #033b4a;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+#portfolio hr{
+    width: 100px;
+  height: 3px;
+  border: none;
+  margin: 5px auto 0;
+  background-color: #15a076;
+}
+#portfolio h2{
+    color: #0f0f0f;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#portfolio{
+    background-color: #383c3d;
+}
+#portfolio .rwo{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 4rem;
+
+}
+#portfolio .rwo .item{
+    background-color: #033b4a;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+#portfolio .rwo .item:hover{
+    transform: scale(1.03);
+}
+#portfolio .rwo .item .item-content{
+    padding: 20px 15px 30px;
+}
+#portfolio .rwo .item .item-content h3{
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+#portfolio .rwo .item .item-content a{
+    font-size: 15px;
+    color: #0a0b0c;
+    font-weight: 500;
+}
+#portfolio .rwo .item img{
+    max-width: 100%;
+    border-bottom: 2px solid #1e1e1f;
+    border-top-left-radius: 5px;
+     border-top-right-radius: 5px;
+}
+#contact h2{
+    text-align: center;
+    font-size: 40px;
+    color: #033b4a;
+    font-weight: 600;
+    letter-spacing: 1px; 
+}
+#contact{
+    background-color: #7f8385;
+}
+#contact{
+    padding: 4rem 0;
+}
+#contact .rwo img{
+    max-width: 250px;
+    margin: auto;
+}
+
+#contact .rwo{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2rem;
+    background: #033b4a;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.2);
+    padding: 2rem 3rem;
+    border-radius: 10px;
+
+}
+#contact .rwo input
+ {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #15a076;
+    border: 1px solid #383c3d;
+    outline: none;
+
+
+
+}
+#contact .rwo textarea{
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #15a076;
+    border: 1px solid #383c3d;
+    outline: none;
+
+}
+#footer{
+    background-color: #222;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+@media  (max-width: 768px){
+  #home .navbar nav{
+    display: block;
+    text-align: center;
+  }
+#home .navbar nav ul{
+    margin-top: 20px;
+}
+#home .navbar nav ul a{
+    margin: 0 8px;
+}
+#home .header-content{
+    grid-template-columns: 1fr;
+}
+#home .header-content .content-text{
+    margin-bottom: 0rem;
+    margin-top: 5rem;
+}
+#home .header-content h1{
+    font-size: 50px;
+}
+header .header-content img{
+    max-width: 250px;
+    margin: auto;
+}
+#about .about-content{
+    grid-template-columns: 1fr;
+    row-gap: 3rem;
+}
+#skills .skills-content .row{
+    grid-template-columns: repeat(2, 1fr);
+}  
+#services .rwo{
+    grid-template-columns: repeat(2, 1fr);
+
+}
+#portfolio .rwo {
+    grid-template-columns: repeat(2, 1fr);
+}
+#contact .rwo{
+   grid-template-columns: 1fr; 
+}
+#contact .rwo img{
+    max-width: 250px;
+    margin: auto;
+}
+}
+@media  (max-width: 528px){
+    #home .header-content h1{
+        font-size: 30px;
+
+    }
+#home .header-content p span{
+    font-size: 16px;
+}
+#home .header-content .title{
+  font-size: 16px;  
+}
+#about h2,
+#skills h2,
+#services h2,
+#portfolio h2,
+#contact h2{
+    font-size: 40px;
+
+}
+#about .about-content .coi-1 h3{
+    font-size: 20px;
+}
+#skills .skills-content .row,
+#services .rwo,
+#portfolio .rwo{
+    grid-template-columns: 1fr;
+}
+#contact .rwo{
+    padding: 2rem 1rem;
+}
+
+}
+
+
+
+/*HEADWR STARE */
